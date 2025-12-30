@@ -1,5 +1,30 @@
 # 💫 About Me:
-I’m currently working on<br><br>    Designing and developing Java back-end services using Spring Boot and RESTful APIs for production systems.<br><br>​<br><br>Building full‑stack web applications with React, Next.js, Node.js, Express, MongoDB and SQL databases.<br><br>​<br><br>Creating clean, responsive user interfaces for dashboards and e‑commerce‑style web platforms.<br><br>    ​<br><br>I’m looking to collaborate on<br><br>    Open‑source MERN and Next.js projects that focus on real‑world products such as admin panels, SaaS tools, and analytics dashboards.<br><br>​<br><br>Java microservices or API‑driven back‑end systems that follow clean architecture and testing best practices.<br><br>​<br><br>Integrations involving authentication, payments, and third‑party APIs for modern web applications.<br><br>    ​<br><br>I’m looking for help with<br><br>    Deepening expertise in the Spring ecosystem, including Spring Security, cloud‑native patterns, and microservices.<br><br>​<br><br>Advanced patterns for scaling React/Next.js applications, performance optimization, and front‑end architecture.<br><br>    ​<br><br>I’m currently learning<br><br>    Advanced Java and Spring (Spring Boot, Spring Security, JPA/Hibernate) with a focus on writing maintainable, testable code.<br><br>​<br><br>System design, database modeling, and performance tuning for both SQL and NoSQL data stores.<br><br>​<br><br>Modern DevOps practices such as Docker, CI/CD pipelines, and cloud deployment workflows.<br><br>    ​<br><br>Ask me about<br><br>    End‑to‑end development of web applications using React, Next.js, Node.js, Express, MongoDB, and SQL.<br><br>​<br><br>Designing REST APIs, implementing authentication and authorization, and structuring Java back‑end services.<br><br>​<br><br>Turning project ideas into production‑ready applications, from architecture and database design to deployment.<br><br>    ​<br><br>Fun fact<br><br>    Outside of work, you will often find me experimenting with new side projects, exploring developer tools, or researching the best tech deals and gadgets.<br><br>​
+I’m currently working on<br><br>
+Designing and developing Java back-end services using Spring Boot and RESTful APIs for production systems.<br><br>
+Building full-stack web applications with React, Next.js, Node.js, Express, and MongoDB / SQL databases.<br><br>
+Creating clean, responsive user interfaces for dashboards and e-commerce-style web platforms.<br><br>
+
+I’m looking to collaborate on<br><br>
+Open-source MERN and Next.js projects focused on real-world products such as admin panels, SaaS tools, and analytics dashboards.<br><br>
+Java microservices and API-driven back-end systems that follow clean architecture and testing best practices.<br><br>
+Integrations involving authentication, payments, and third-party APIs for modern web applications.<br><br>
+
+I’m looking for help with<br><br>
+Deepening expertise in the Spring ecosystem, including Spring Security, cloud-native patterns, and microservices.<br><br>
+Advanced patterns for scaling React / Next.js applications, performance optimization, and front-end architecture.<br><br>
+
+I’m currently learning<br><br>
+Advanced Java and Spring (Spring Boot, Spring Security, JPA/Hibernate) with a focus on writing maintainable, testable code.<br><br>
+System design, database modeling, and performance tuning for both SQL and NoSQL data stores.<br><br>
+Modern DevOps practices such as Docker, CI/CD pipelines, and cloud deployment workflows.<br><br>
+
+Ask me about<br><br>
+End-to-end development of web applications using React, Next.js, Node.js, Express, MongoDB, and SQL.<br><br>
+Designing REST APIs, implementing authentication and authorization, and structuring Java back-end services.<br><br>
+Turning project ideas into production-ready applications, from architecture and database design to deployment.<br><br>
+
+Fun fact<br><br>
+Outside of work, you’ll often find me experimenting with side projects, exploring developer tools, or researching the best tech deals and gadgets.<br><br>​
 
 
 ## 🌐 Socials:
